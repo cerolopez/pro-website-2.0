@@ -10,7 +10,7 @@ export default function Hero() {
           Hi, I'm Cecilia
         </h1>
         <p className="text-lg md:text-xl mb-8 text-black dark:text-white max-w-xl mx-auto">
-          I'm a hybrid content strategist and AI engineer passionate about crafting human-centered digital experiences.
+          I'm a prompt engineer specializing in AI quality evaluation with a BA in Linguistics and MS in Computer Science.
         </p>
         <Chatbot />
       </div>

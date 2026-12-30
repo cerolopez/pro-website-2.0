@@ -15,13 +15,10 @@ export default function Home() {
               <div className="text-left space-y-12">
                 <div className="space-y-4">
                   <p className="text-base text-black dark:text-gray-300">
-                  I've always been a maker at heart, whether I'm writing, designing, or building with code. That creative foundation combined with technical curiosity has shaped my career. With a BA in linguistics, an MS in computer science, and over a decade in digital content, I've found my niche making AI experiences intuitive and human-centered.
+                    I'm an AI linguist/engineer who's passionate about thoughtful, human-centered AI. My unique blend of language expertise and technical knowledge makes me particularly adept at AI quality evaluation and prompt engineering.
                   </p>
                   <p className="text-base text-black dark:text-gray-300">
-                    My career has taken me from content editing at an e-learning startup to Meta's research marketing team, and most recently into AI and prompt engineering. After being laid off in 2022 while enrolled in grad school, I was able to fully focus on my master's coursework at Northeastern, graduating in 2024 with a focus on NLP, frontend web development, and HCI/UX.
-                  </p>
-                  <p className="text-base text-black dark:text-gray-300">
-                    These days, I'm based in San Jose, working on projects that combine generative AI, UX design, and content strategy. I'm particularly drawn to work that makes powerful technology feel approachable and intuitive. Whether I'm crafting prompts, designing interfaces, or developing web applications, I'm always thinking about the humans on the other side of the screen.
+                    I'm currently based in San Jose, California, working remotely on the Human-Centered AI team at Apple. I am open to FTE opportunities, but am not seeking new contract work.
                   </p>
                 </div>
               </div>
@@ -34,7 +31,37 @@ export default function Home() {
                 Experience
               </h2>
               <div className="space-y-12">
+
                 {/* Job Entry 1 */}
+                <div className="flex flex-col sm:flex-row gap-6">
+                  <div className="w-full sm:w-1/3 sm:flex-shrink-0">
+                    <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
+                      April 2026 - present
+                    </p>
+                  </div>
+                  <div className="w-full sm:w-2/3">
+                    <h3 className="text-md font-bold text-black dark:text-white mb-2">
+                      AI Linguist - Apple via TekSystems
+                    </h3>
+                    <p className="text-sm text-black dark:text-gray-300 mb-3">
+                      Improved autograder prompts for AI-generated review summaries, increasing balanced accuracy against human labels from about 60% to 80% for several evaluation categories. Redirected a rule-based (regex) NLP project to an autograder approach, increasing balanced accuracy from 50-70% to around 90-97% for three categories: repetition, punctuation and grammar, and localization.
+
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
+                        Prompt Engineering
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
+                        AI Quality Evaluation
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
+                        Golden Dataset Curation
+                      </span>
+
+                    </div>
+                  </div>
+                </div>
+                {/* Job Entry 2 */}
                 <div className="flex flex-col sm:flex-row gap-6">
                   <div className="w-full sm:w-1/3 sm:flex-shrink-0">
                     <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
@@ -55,17 +82,11 @@ export default function Home() {
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
                         LLM Chatbots
                       </span>
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        AI Image Gen
-                      </span>
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Developer Management
-                      </span>
                     </div>
                   </div>
                 </div>
 
-                {/* Job Entry 2 */}
+                {/* Job Entry 3 */}
                 <div className="flex flex-col sm:flex-row gap-6">
                   <div className="w-full sm:w-1/3 sm:flex-shrink-0">
                     <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
@@ -74,26 +95,23 @@ export default function Home() {
                   </div>
                   <div className="w-full sm:w-2/3">
                     <h3 className="text-md font-bold text-black dark:text-white mb-2">
-                      UX Writer & Content Designer - Google via Dexian
+                      AI Content Designer - Google via Dexian
                     </h3>
                     <p className="text-sm text-black dark:text-gray-300 mb-3">
                       Analyzed the quality of datasets used for LLM training and fine tuning. Developed LLM evaluation rubrics to quantify dataset quality. Fact-checked prompt responses generated by LLMs and human curators. Led small team of curators in generating golden datasets for LLM training
                     </p>
                     <div className="flex flex-wrap gap-2">
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        LLMs
+                        Golden Dataset Curation
                       </span>
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Dataset Curation
-                      </span>
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Data Analysis
+                        AI Quality Evaluation
                       </span>
                     </div>
                   </div>
                 </div>
 
-                {/* Job Entry 3 */}
+                {/* Job Entry 4 */}
                 <div className="flex flex-col sm:flex-row gap-6">
                   <div className="w-full sm:w-1/3 sm:flex-shrink-0">
                     <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
@@ -121,7 +139,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Job Entry 4 */}
+                {/* Job Entry 5 */}
                 <div className="flex flex-col sm:flex-row gap-6">
                   <div className="w-full sm:w-1/3 sm:flex-shrink-0">
                     <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
@@ -137,38 +155,13 @@ export default function Home() {
                     </p>
                     <div className="flex flex-wrap gap-2">
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Research & Fact-Checking
+                        AI Quality Evaluation
                       </span>
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        LLM Data Curation
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Job Entry 5 */}
-                <div className="flex flex-col sm:flex-row gap-6">
-                  <div className="w-full sm:w-1/3 sm:flex-shrink-0">
-                    <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
-                      January 2020 - January 2023
-                    </p>
-                  </div>
-                  <div className="w-full sm:w-2/3">
-                    <h3 className="text-md font-bold text-black dark:text-white mb-2">
-                      Web Content Manager - Meta
-                    </h3>
-                    <p className="text-sm text-black dark:text-gray-300 mb-3">
-                    Led large-scale website initiatives and UX optimization projects for the Meta Research website in collaboration with web vendors. Developed content strategy for the Meta Research blog in collaboration with program managers and research teams. Earned promotion in 2021.
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Web Content Management
+                        Golden Dataset Curation
                       </span>
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Editorial Management
-                      </span>
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Content Strategy
+                        AI Data Annotation
                       </span>
                     </div>
                   </div>
@@ -178,25 +171,25 @@ export default function Home() {
                 <div className="flex flex-col sm:flex-row gap-6">
                   <div className="w-full sm:w-1/3 sm:flex-shrink-0">
                     <p className="text-sm text-gray-500 dark:text-gray-400 text-left">
-                    May 2018 - December 2019
+                    May 2018 - January 2023
                     </p>
                   </div>
                   <div className="w-full sm:w-2/3">
                     <h3 className="text-md font-bold text-black dark:text-white mb-2">
-                      Content Strategist - Meta via Crystal Equation
+                      Content Strategist - Crystal Equation -&gt; Meta
                     </h3>
                     <p className="text-sm text-black dark:text-gray-300 mb-3">
-                      Managed the Meta Research blog and website, ensuring editorial consistency, brand alignment, and a cohesive user experience while optimizing content for SEO. Collaborated with program managers to develop print brochures, flyers, blog content, and other collateral, ensuring editorial excellence, brand consistency, and timely delivery of marketing materials. Received headcount in 2019.
+                      Led large-scale website initiatives and UX optimization projects for the Meta Research website in collaboration with web vendors. Developed content strategy for the Meta Research blog in collaboration with program managers and research teams. Received headcount in 2019 and earned promotion in 2021.
                     </p>
                     <div className="flex flex-wrap gap-2">
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Project Management
-                      </span>
-                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
-                        Writing & Editing
+                        Web Content Management
                       </span>
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
                         Content Strategy
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
+                        Editorial Management
                       </span>
                     </div>
                   </div>
@@ -276,7 +269,7 @@ export default function Home() {
                           />
                         </svg>
                       </a>
-                      <a
+                      {/* <a
                         href="https://www.figma.com/design/jF0ICriuOsl4um4eCvzERg/Behalf-Bot?node-id=0-1&t=cArwpCXopZhExj0j-1"
                         className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 flex items-center gap-1"
                       >
@@ -294,10 +287,10 @@ export default function Home() {
                             d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
                           />
                         </svg>
-                      </a>
+                      </a> */}
                     </div>
                     <p className="text-sm text-black dark:text-gray-300 mb-3">
-                      As a personal project, I built a chatbot that answers career questions on my behalf. The prompt I wrote instructs GPT-4 to answer questions based off various use cases, referencing content from my LinkedIn and website.
+                      As a personal project, I built a chatbot that answers career questions on my behalf. The prompt I wrote instructs Claude to answer questions based off various use cases, referencing content from my LinkedIn and website.
                     </p>
                     <div className="flex flex-wrap gap-2">
                       <span className="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-xs text-gray-700 dark:text-gray-300">
@@ -312,9 +305,11 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
+                </div>
+                </section>
 
                 {/* Project 3: Professional Website 2.0 */}
-                <div className="flex flex-col sm:flex-row gap-6">
+                {/* <div className="flex flex-col sm:flex-row gap-6">
                 <div className="w-32 h-20 md:w-40 md:h-24 lg:w-48 lg:h-28 flex-shrink-0 relative overflow-hidden shadow-lg">
                   <Image
                     src="/professional-website.png"
@@ -382,9 +377,9 @@ export default function Home() {
                       </span>
                     </div>
                   </div>
-                </div>
+                </div> */}
                 {/* Project 1: AI Characters */}
-                <div className="flex flex-col sm:flex-row gap-6">
+                {/* <div className="flex flex-col sm:flex-row gap-6">
                 <div className="w-32 h-20 md:w-40 md:h-24 lg:w-48 lg:h-28 flex-shrink-0 relative overflow-hidden shadow-lg">
                   <Image
                     src="/ai-character-site.png"
@@ -455,8 +450,8 @@ export default function Home() {
                           />
                         </svg>
                       </a>
-                    </div>
-                    <p className="text-sm text-black dark:text-gray-300 mb-3">
+                    </div> */}
+                    {/* <p className="text-sm text-black dark:text-gray-300 mb-3">
                       To showcase my prompt engineering skills, I designed and developed a subsection of this website where people can learn about and interact with the AI characters that I develop. It also includes a blog section for updates.
                     </p>
                     <div className="flex flex-wrap gap-2">
@@ -477,10 +472,10 @@ export default function Home() {
                       </span>
                     </div>
                   </div>
-                </div>
+                </div> */}
 
                 {/* Project 4: Meta Research Website */}
-                <div className="flex flex-col sm:flex-row gap-6">
+                {/* <div className="flex flex-col sm:flex-row gap-6">
                 <div className="w-32 h-20 md:w-40 md:h-24 lg:w-48 lg:h-28 flex-shrink-0 relative overflow-hidden shadow-lg">
                   <Image
                     src="/meta-research.png"
@@ -534,13 +529,13 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-            </section>
+            </section>*/}
           </div>
         </div>
       </div>
       <footer className="py-8 px-4 sm:px-6 lg:px-8 text-center">
         <p className="text-xs text-gray-500 dark:text-gray-400">
-          © 2025 Cecilia Lopez. All rights reserved.
+          © 2027 Cecilia Lopez. All rights reserved.
         </p>
       </footer>
     </div>
